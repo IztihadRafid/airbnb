@@ -17,9 +17,10 @@ import {
 } from "../ui/navigation-menu";
 import { Badge } from "../ui/badge";
 import DropdownMenu from "../DropdownMenu";
+import HeaderContents from "../HeaderContents";
 const Navbar = () => {
   return (
-    <header className="bg-[#F7F7F7]">
+    <header className="bg-[#F7F7F7] pb-8">
       <nav className="max-w-full mx-auto px-4 sm:px-6 lg:px-10 flex items-center justify-between">
         {/* logo */}
         <div>
@@ -107,6 +108,8 @@ const Navbar = () => {
          
         </div>
       </nav>
+
+      <HeaderContents></HeaderContents>
     </header>
   );
 };
